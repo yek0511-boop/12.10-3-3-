@@ -642,11 +642,7 @@
         return;
       }
 
-      if (!ACCESS_KEY) {
-        document.getElementById("pageSubtitle").textContent = "접근 제한";
-        listEl.innerHTML = `<div class="center-state error">접속 키(?k=...)가 없는 링크입니다.<br>전달받은 전체 링크로 접속해 주세요.</div>`;
-        return;
-      }
+     
 
       document.getElementById("pageSubtitle").textContent = "불러오는 중…";
       listEl.innerHTML = `<div class="center-state">구글 시트에서 명단을 불러오는 중…</div>`;
